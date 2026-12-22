@@ -27,7 +27,8 @@ CIは、操作を減らすだけの便利なUIではありません。自然や�
 |---|---|---|
 | 1 | [おもてなしレイヤー](principles/01-omotenashi-layer.md) | メニューを並べておかない。目を向けたときだけ2、3個の選択肢が現れ、用が済むと消える |
 | 2 | [記憶と声](principles/02-memory-and-voice.md) | 物が、自分の状態や歴史を、番号ではなくやさしい言葉で伝える |
-| 3 | [形のないものに声を](principles/03-voice-for-the-intangible.md)（案） | 数字やデータや仕組みにも、性格を持たせられる |
+| 3 | [形のないものに声を](principles/03-voice-for-the-intangible.md) | 数字やデータや仕組みにも、性格を持たせられる |
+| 4 | [感覚を返す](principles/04-return-the-senses.md) | 答えはすぐに、背後の兆しを添えて渡し、やがて人が自分で読めるようになったら身を引く。安全にかかわることは例外 |
 
 ## 使い方
 
@@ -35,7 +36,13 @@ CIは、操作を減らすだけの便利なUIではありません。自然や�
 - **開発者・AI**：画面を作るとき、[AI向けの指示書](prompts/companion-interface-guide.md)をコーディングアシスタントに渡してください。
 - **研究者・教育者**：[事例](cases/)は同じ形式でまとめているので、比較や引用に使えます。
 
+## 本
+
+この考え方を一冊にまとめた日本語の本、『気配のデザイン〜Companion Interface』を準備しています。
+
 ## ライセンス
 
 - 文章・原則・画像：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。商用を含めて自由に使えます。使うときは「Companion Interface by Mac Funamizu」と表記してください。
 - コード：MITライセンス
+
+詳しくは[LICENSE.md](LICENSE.md)を見てください。

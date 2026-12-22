@@ -29,7 +29,8 @@ See [the foundation](principles/00-foundation-aesthetic-resonance.md).
 |---|---|---|
 | 1 | [Omotenashi Layer](principles/01-omotenashi-layer.md) | No menus waiting. Two or three choices appear when you focus, then disappear. |
 | 2 | [Memory & Voice](principles/02-memory-and-voice.md) | Things share their state and history in gentle words, not codes. |
-| 3 | [A Voice for the Intangible](principles/03-voice-for-the-intangible.md) *(draft)* | Numbers, data, and systems can have character too. |
+| 3 | [A Voice for the Intangible](principles/03-voice-for-the-intangible.md) | Numbers, data, and systems can have character too. |
+| 4 | [Return the Senses](principles/04-return-the-senses.md) | Give the answer at once, with the signs behind it, so people can learn to read for themselves, then step back. Safety information is the exception. |
 
 ## How to use this repository
 
@@ -41,6 +42,10 @@ See [the foundation](principles/00-foundation-aesthetic-resonance.md).
 
 Each case takes something that already exists and asks what it would become as a Companion Interface.
 See [cases/README.md](cases/README.md) for the list and the template.
+
+## The book
+
+A Japanese-language book that develops these ideas, *Kehai no Design: Companion Interface* (気配のデザイン〜Companion Interface), is in preparation.
 
 ## Background
 
@@ -55,6 +60,8 @@ CI builds on and is in conversation with: Calm Technology (Mark Weiser and John 
 
 - Text, principles, and images: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to use, adapt, and share, including commercially, with credit: "Companion Interface by Mac Funamizu".
 - Code samples: MIT License.
+
+See [LICENSE.md](LICENSE.md).
 
 ## Contributing
 
