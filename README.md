@@ -6,8 +6,9 @@ Japanese name: 気配のインターフェース (*Kehai no Interface*)
 Companion Interface (CI) is an open design framework by [Mac Funamizu](https://macfunamizu.myportfolio.com/projects).
 It asks one question:
 
-> How do interface design principles change when we treat objects, data, and systems
-> not as tools to operate, but as companions?
+> How can we make what lies between things and people gentler and more beautiful?
+
+This question moves beyond the premise of making screens easier to use. The principles below are present responses to it, and the question stays open.
 
 Traditional GUIs were built on an industrial premise: people are operators who command passive tools.
 As AI takes on more of the complexity behind the scenes, that premise no longer fits.
