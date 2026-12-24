@@ -8,7 +8,7 @@ It asks one question:
 
 > How can we make what lies between things and people gentler and more beautiful?
 
-This question moves beyond the premise of making screens easier to use. The principles below are present responses to it, and the question stays open.
+To work with this question, set the thing's name aside and ask about what lies beyond it. For a clock: "What would be gentle between a person and time?" The answer may not be a clock at all.
 
 Traditional GUIs were built on an industrial premise: people are operators who command passive tools.
 As AI takes on more of the complexity behind the scenes, that premise no longer fits.
