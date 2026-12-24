@@ -1,6 +1,6 @@
 # Foundation: Aesthetic Resonance
 
-The three principles describe how a Companion Interface **behaves**.
+The four principles describe how a Companion Interface **behaves**.
 This foundation describes how it should **feel**.
 
 Companion Interface is not only a way to reduce operations. It aims for a quiet beauty that emerges from nature, time, and relationships.
